@@ -56,6 +56,8 @@ Content distinguishes current responsibilities, proposals, completed work, and o
 
 No assistant services or private integrations are connected to this standalone site. The public portfolio URL above was verified during this documentation review.
 
-## Verification and next steps
+## Verification
 
-Existing process notes describe prior visual and behavior checks. The current documentation pass checks generated local routes/assets; it does not certify deployment or repeat all interactive tests. Fresh responsive screenshots and a repeatable build/link check are useful next steps.
+The portfolio home page, background page, downloadable PDF, and The Cozy Cursor's linked public site returned successful HTTP responses during the November 27, 2026 review. Repository documentation links also resolved. Existing process notes retain the earlier visual and behavior checks.
+
+Application functionality and the accuracy of historical résumé copies require their own review. Source and generated files should be verified together before a deployment.
